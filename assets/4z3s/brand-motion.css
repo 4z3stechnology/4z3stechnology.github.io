@@ -1,0 +1,19 @@
+/* 4Z3S: theme-matched source logo + motion enhancement. No layout redesign. */
+.brand .brand-symbol{display:inline-block;width:42px;height:44px;object-fit:contain;flex:0 0 42px;vertical-align:middle;filter:drop-shadow(0 2px 6px #27bfff44);transform-origin:center;transition:transform .28s ease,filter .28s ease}
+.footer-inner .brand .brand-symbol{width:38px;height:40px;flex-basis:38px}
+.hero>img{transition:transform .45s cubic-bezier(.2,.7,.25,1),box-shadow .45s ease,border-color .35s ease;transform-origin:center;will-change:auto}
+#catalog .project-icon{transition:transform .28s cubic-bezier(.2,.7,.25,1),box-shadow .28s ease}
+#catalog .project-icon svg{transition:transform .28s ease;transform-origin:center}
+#catalog article{transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.hero .links a,footer .links a,#catalog .visit{transition:transform .22s ease,filter .22s ease,box-shadow .22s ease}
+.brand:focus-visible .brand-symbol,#catalog article:focus-within .project-icon{filter:drop-shadow(0 0 9px #35caff88)}
+@media (hover:hover) and (pointer:fine){
+ .brand:hover .brand-symbol{transform:translateY(-2px) rotate(-7deg) scale(1.09);filter:drop-shadow(0 0 10px #35caffaa)}
+ .hero>img:hover{transform:scale(1.07) rotate(-2deg);border-color:#b4f4ff;box-shadow:0 0 0 10px #2ccaff33,0 0 34px #2ccaff88,0 0 65px #117ac855}
+ #catalog article:hover{transform:translateY(-3px);border-color:#38a5e8;box-shadow:0 10px 24px #087cb01c}
+ #catalog article:hover .project-icon{transform:translateY(-2px) scale(1.07);box-shadow:0 5px 16px #0e91e54d}
+ #catalog article:hover .project-icon svg{transform:rotate(-8deg) scale(1.08)}
+ .hero .links a:hover,footer .links a:hover,#catalog .visit:hover{transform:translateY(-2px);filter:brightness(1.12)}
+}
+@media(max-width:680px){.brand .brand-symbol{width:36px;height:38px;flex-basis:36px}}
+@media(prefers-reduced-motion:reduce){.brand .brand-symbol,.hero>img,#catalog article,#catalog .project-icon,#catalog .project-icon svg,.hero .links a,footer .links a,#catalog .visit{transition:none!important;animation:none!important;transform:none!important}}
