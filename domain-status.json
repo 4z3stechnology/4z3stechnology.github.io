@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T21:12:28.863938+00:00",
+  "checked_at": "2026-12-17T06:04:06.977703+00:00",
   "projects": {
     "berkahananda": {
       "url": "https://berkahananda.banggaikab.go.id/",
@@ -18,13 +18,11 @@
     },
     "pptq": {
       "url": "https://pptqibnuabbasmuna.com/",
-      "status": "online",
-      "http_code": 200
+      "status": "unknown"
     },
     "qr-school": {
       "url": "https://qrschool.saktibanggai.com/",
-      "status": "online",
-      "http_code": 200
+      "status": "unknown"
     },
     "sibasodara": {
       "url": "https://sibasodara.banggaikab.go.id/",
@@ -46,8 +44,7 @@
     },
     "diadanaku": {
       "url": "https://diadanakuprinting.com/",
-      "status": "online",
-      "http_code": 200
+      "status": "unknown"
     },
     "loloya": {
       "url": "https://loloya.id/",
