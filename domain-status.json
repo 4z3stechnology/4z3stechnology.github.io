@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T00:46:26.700888+00:00",
+  "checked_at": "2026-12-22T14:18:01.485988+00:00",
   "projects": {
     "berkahananda": {
       "url": "https://berkahananda.banggaikab.go.id/",
@@ -46,8 +46,7 @@
     },
     "diadanaku": {
       "url": "https://diadanakuprinting.com/",
-      "status": "online",
-      "http_code": 200
+      "status": "unknown"
     },
     "loloya": {
       "url": "https://loloya.id/",
