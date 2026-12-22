@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T14:18:01.485988+00:00",
+  "checked_at": "2026-12-22T23:16:36.033893+00:00",
   "projects": {
     "berkahananda": {
       "url": "https://berkahananda.banggaikab.go.id/",
@@ -23,8 +23,7 @@
     },
     "qr-school": {
       "url": "https://qrschool.saktibanggai.com/",
-      "status": "online",
-      "http_code": 200
+      "status": "unknown"
     },
     "sibasodara": {
       "url": "https://sibasodara.banggaikab.go.id/",
