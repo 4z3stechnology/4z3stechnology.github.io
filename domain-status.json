@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T06:53:51.729589+00:00",
+  "checked_at": "2026-12-28T22:38:40.096189+00:00",
   "projects": {
     "berkahananda": {
       "url": "https://berkahananda.banggaikab.go.id/",
@@ -13,7 +13,8 @@
     },
     "balita": {
       "url": "https://balita.butonutarakab.go.id/",
-      "status": "unknown"
+      "status": "online",
+      "http_code": 200
     },
     "pptq": {
       "url": "https://pptqibnuabbasmuna.com/",
@@ -27,8 +28,7 @@
     },
     "sibasodara": {
       "url": "https://sibasodara.banggaikab.go.id/",
-      "status": "online",
-      "http_code": 200
+      "status": "unknown"
     },
     "apelsiaga": {
       "url": "https://apelsiaga.banggaikab.go.id/",
