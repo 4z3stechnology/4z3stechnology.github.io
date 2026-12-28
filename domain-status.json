@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T22:25:55.359165+00:00",
+  "checked_at": "2026-12-28T06:53:51.729589+00:00",
   "projects": {
     "berkahananda": {
       "url": "https://berkahananda.banggaikab.go.id/",
@@ -13,8 +13,7 @@
     },
     "balita": {
       "url": "https://balita.butonutarakab.go.id/",
-      "status": "online",
-      "http_code": 200
+      "status": "unknown"
     },
     "pptq": {
       "url": "https://pptqibnuabbasmuna.com/",
